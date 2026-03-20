@@ -1,0 +1,17 @@
+Date,Product,Sales_Amount,Region
+01-01-2026,Laptop,25000,South
+02-01-2026,Mobile,18000,South
+03-01-2026,Headphones,,South
+04-01-2026,Laptop,300000,South
+05-01-2026,Keyboard,4500,North
+06-01-2026,Mouse,5200,South
+07-01-2026,Mobile,19000,East
+08-01-2026,Laptop,26000,South
+09-01-2026,Charger,,West
+10-01-2026,Tablet,24000,South
+,,,
+,,,
+a) Best statistical measure: Median,,,
+There are extreme outlier values (like 300000),,,
+"b) =MEDIAN(IF(D2:D11=""South"",C2:C11))",,,
+"c)=AVERAGEIFS(C2:C11, D2:D11, ""South"", C2:C11, ""<30000"")",,,
